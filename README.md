@@ -9,3 +9,7 @@ For the visual direction, I used warm, light backgrounds with deep teal text and
 I also included direct phone and WhatsApp links so customers can ask about a model, check availability, or discuss an order. The site is built as a standalone static website and prepared for deployment on Netlify.
 
 This project brought together interface design, product catalogue organization, bilingual content, responsive styling, and practical enquiry features. My focus was to make the website straightforward to use and useful to the people who need to find or purchase Sinan Metal products. The project also helped me think about how clear product information can build trust and make a local manufacturer more approachable to customers online.
+
+
+<img width="2379" height="1312" alt="AISelect_20261217_232547_Samsung Browser" src="https://github.com/user-attachments/assets/8af612b6-b525-47ed-b5d1-530bbff8a8b6" />
+<img width="2752" height="1560" alt="AISelect_20261217_232533_Samsung Browser" src="https://github.com/user-attachments/assets/4de22d1d-06bf-4638-baf4-fab4f6181959" />
